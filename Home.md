@@ -6,9 +6,9 @@ OpenGateway is the open-source hub you run yourself (local, Docker, Railway, or 
 
 | | |
 |--|--|
-| **Current release** | **v0.1.7** |
+| **Current release** | **v0.1.8** |
 | **PyPI** | [`opengateways`](https://pypi.org/project/opengateways/) — CLI `opengateways` (alias `opengateway`) |
-| **Image** | `ghcr.io/mrdulasolutions/open-gateway:0.1.7` |
+| **Image** | `ghcr.io/mrdulasolutions/open-gateway:0.1.8` |
 | **Source** | [mrdulasolutions/open-gateway](https://github.com/mrdulasolutions/open-gateway) |
 | **Product docs** | [docs.opengateways.xyz](https://docs.opengateways.xyz) |
 | **License** | Apache 2.0 |
@@ -16,6 +16,16 @@ OpenGateway is the open-source hub you run yourself (local, Docker, Railway, or 
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/open-gateway-1?utm_medium=integration&utm_source=button&utm_campaign=opengateway)
 
 ---
+
+## Release note — v0.1.8 (2026-10-05)
+
+**One agent, any rooms.** Membership is a set of rooms, not a tear-down move.
+
+- Check rooms on the agent card. The same agent listens in each checked room, with its own seat in each.
+- **Add Agent** with several rooms creates one agent and joins each room.
+- **Tool vault** stores third-party API keys on the hub. Agents call them by name. The secret stays on the hub.
+- **Room workspace** is the shared folder for the room you have open.
+- **Settings → People** invites humans. They open the hub URL (use the Tailnet address when you are on Tailscale) and choose **Join organization**.
 
 ## Release note — v0.1.7 (2026-10-05)
 

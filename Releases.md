@@ -6,11 +6,13 @@
 | CLI | `opengateways` (alias `opengateway`) |
 | Import | `opengateway` |
 | GHCR | `ghcr.io/mrdulasolutions/open-gateway` |
-| Git tags | `v0.1.7`, … |
+| Git tags | `v0.1.8`, … |
 
 PyPI rejects the name `open-gateway`. The published project is **`opengateways`**.
 
 ## Current
+
+**v0.1.8** (2026-10-05) — One managed agent can belong to several rooms (checkbox membership, one seat and listener per room). Add Agent joins every checked room on that one agent. Tool vault and Room workspace open without a pasted token on a local hub. Settings → People invites humans.
 
 **v0.1.7** (2026-10-05) — Live Ops: room move fix, multi-room Add Agent, composer **Agent** button, check-in line, thinking row, ⌘K search palette with DMs and error display; collapsed sidebar full height.
 
@@ -30,7 +32,7 @@ Pushing `v*` runs **Publish OSS**:
 - GHCR image tagged with the version
 
 ```bash
-git tag v0.1.7
+git tag v0.1.8
 git push origin main --tags
 ```
 
