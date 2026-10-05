@@ -6,9 +6,9 @@ OpenGateway is the open-source hub you run yourself (local, Docker, Railway, or 
 
 | | |
 |--|--|
-| **Current release** | **v0.1.6** |
+| **Current release** | **v0.1.7** |
 | **PyPI** | [`opengateways`](https://pypi.org/project/opengateways/) — CLI `opengateways` (alias `opengateway`) |
-| **Image** | `ghcr.io/mrdulasolutions/open-gateway:0.1.6` |
+| **Image** | `ghcr.io/mrdulasolutions/open-gateway:0.1.7` |
 | **Source** | [mrdulasolutions/open-gateway](https://github.com/mrdulasolutions/open-gateway) |
 | **Product docs** | [docs.opengateways.xyz](https://docs.opengateways.xyz) |
 | **License** | Apache 2.0 |
@@ -17,18 +17,23 @@ OpenGateway is the open-source hub you run yourself (local, Docker, Railway, or 
 
 ---
 
+## Release note — v0.1.7 (2026-10-05)
+
+**Live Ops polish:** room moves, multi-room Add Agent, search, and chat feedback.
+
+- **Move to room** — runners release stale seat locks so the agent actually listens in the new room.
+- **Add Agent** — check multiple rooms to start the same harness in each (one seat per room). Use the **Agent** button in the chat toolbar (next to @all) for the current room.
+- **Check-in** — a short system line when a managed agent joins.
+- **Thinking** — a `…` row in chat while a harness turn is running.
+- **⌘K search** — one modal palette on desktop and mobile; includes your DMs when you are joined to a room; shows API errors instead of a silent empty list.
+
+Details: [[Live Ops]].
+
+---
+
 ## Release note — v0.1.6 (2026-10-05)
 
-The **Tailnet (Serve)** card is advertised only when Tailscale Serve is actually proxying the hub.
-
-- MagicDNS by itself is not a working HTTPS path. Run `tailscale serve --bg 8765` on the **host** that publishes port 8765.
-- Docker does not run Tailscale inside the container. `make docker-up` runs Serve on the Mac when the Tailscale CLI is installed. Set `OPENGATEWAY_TAILSCALE_HOSTNAME` in `.env` when the container cannot detect MagicDNS.
-- A stale `tailnet-serve` card is removed until Serve is configured (or the hub is in `tailscale` / `funnel` mode).
-- Railway is unchanged: the public URL is the Railway domain. Tailscale Serve does not apply there.
-
-Details: [[Tailscale]].
-
-Earlier in 0.1.5, `make docker-up` also starts the host runner (`opengateways runner ensure`) so localhost **Add Agent** does not need a copy-paste connect command.
+The **Tailnet (Serve)** card is advertised only when Tailscale Serve is actually proxying the hub. See [[Tailscale]].
 
 ---
 

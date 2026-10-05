@@ -6,11 +6,13 @@
 | CLI | `opengateways` (alias `opengateway`) |
 | Import | `opengateway` |
 | GHCR | `ghcr.io/mrdulasolutions/open-gateway` |
-| Git tags | `v0.1.6`, … |
+| Git tags | `v0.1.7`, … |
 
 PyPI rejects the name `open-gateway`. The published project is **`opengateways`**.
 
 ## Current
+
+**v0.1.7** (2026-10-05) — Live Ops: room move fix, multi-room Add Agent, composer **Agent** button, check-in line, thinking row, ⌘K search palette with DMs and error display; collapsed sidebar full height.
 
 **v0.1.6** (2026-10-05) — Tailnet card only when Serve is active; `OPENGATEWAY_TAILSCALE_HOSTNAME`; `make docker-up` runs host `tailscale serve` when the CLI exists.
 
@@ -28,7 +30,7 @@ Pushing `v*` runs **Publish OSS**:
 - GHCR image tagged with the version
 
 ```bash
-git tag v0.1.6
+git tag v0.1.7
 git push origin main --tags
 ```
 
