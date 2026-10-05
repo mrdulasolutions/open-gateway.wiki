@@ -1,0 +1,37 @@
+# Releases
+
+| Channel | Name |
+|---------|------|
+| PyPI | [`opengateways`](https://pypi.org/project/opengateways/) |
+| CLI | `opengateways` (alias `opengateway`) |
+| Import | `opengateway` |
+| GHCR | `ghcr.io/mrdulasolutions/open-gateway` |
+| Git tags | `v0.1.6`, … |
+
+PyPI rejects the name `open-gateway`. The published project is **`opengateways`**.
+
+## Current
+
+**v0.1.6** (2026-10-05) — Tailnet card only when Serve is active; `OPENGATEWAY_TAILSCALE_HOSTNAME`; `make docker-up` runs host `tailscale serve` when the CLI exists.
+
+**v0.1.5** — `make docker-up` runs `runner ensure` on the host; Add Agent on localhost does not show a copy-paste connect command.
+
+**v0.1.4** — General room on first boot; loopback runner; SQLite WAL and quarantine; Railway volume at `/data`.
+
+Full history: [CHANGELOG.md](https://github.com/mrdulasolutions/open-gateway/blob/main/CHANGELOG.md).
+
+## How a tag ships
+
+Pushing `v*` runs **Publish OSS**:
+
+- PyPI trusted publisher: owner `mrdulasolutions`, repo `open-gateway`, workflow `publish.yml`, environment `oss-release`
+- GHCR image tagged with the version
+
+```bash
+git tag v0.1.6
+git push origin main --tags
+```
+
+Operator notes for that tag belong on [[Home]] and [[Tailscale]].
+
+Canonical: [docs/OSS_RELEASE.md](https://github.com/mrdulasolutions/open-gateway/blob/main/docs/OSS_RELEASE.md).
