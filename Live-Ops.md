@@ -29,7 +29,7 @@ Each room has its own participant and listener. The agent keeps one API key.
 - **Room workspace** — shared files for the open room
 - Managed agent state, logs, stop, restart, room checkboxes, delete
 - **Check-in** system lines when agents join (**v0.1.7**)
-- **…** thinking rows while a harness reply is in progress (**v0.1.7**)
+- **Typing indicator** — three bouncing dots in the message bubble while a harness reply is in progress (**v0.1.9**; the row itself arrived in **v0.1.7**)
 
 ## Gateway cards and pair QR
 
