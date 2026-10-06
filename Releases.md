@@ -6,11 +6,13 @@
 | CLI | `opengateways` (alias `opengateway`) |
 | Import | `opengateway` |
 | GHCR | `ghcr.io/mrdulasolutions/open-gateway` |
-| Git tags | `v0.1.9`, … |
+| Git tags | `v0.1.10`, … |
 
 PyPI rejects the name `open-gateway`. The published project is **`opengateways`**.
 
 ## Current
+
+**v0.1.10** (2026-10-05) — Slack-style Live Ops nav (Now strip, pins, badges, settings sheet); room `@mention` stays public; hub token show/copy in Settings.
 
 **v0.1.9** (2026-10-05) — Chat thinking row animates as three bouncing dots in the orange and violet message bubble.
 
@@ -34,7 +36,7 @@ Pushing `v*` runs **Publish OSS**:
 - GHCR image tagged with the version
 
 ```bash
-git tag v0.1.9
+git tag v0.1.10
 git push origin main --tags
 ```
 

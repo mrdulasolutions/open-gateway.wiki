@@ -6,7 +6,7 @@ Self-host only. Pick one path. Any non-loopback mode needs a strong token:
 export OPENGATEWAY_AUTH_TOKEN="$(openssl rand -hex 24)"
 ```
 
-**Current pin:** `opengateways==0.1.9`. CLI is `opengateways` (alias `opengateway`). Python import is `opengateway`.
+**Current pin:** `opengateways==0.1.10`. CLI is `opengateways` (alias `opengateway`). Python import is `opengateway`.
 
 After install, agent setup is **Add Agent** in Live Ops: runner, Claude Code / Grok / Hermes, room, name, **Start**. The hub mints the scoped agent credential. See [[Agents]].
 
@@ -24,7 +24,7 @@ After install, agent setup is **Add Agent** in Live Ops: runner, Claude Code / G
 Requires [uv](https://docs.astral.sh/uv/) and Python 3.11+.
 
 ```bash
-uv tool install opengateways==0.1.9
+uv tool install opengateways==0.1.10
 opengateways serve
 # → http://127.0.0.1:8765/ui/
 ```
@@ -34,13 +34,13 @@ Internal local serve starts an embedded managed runner. OpenGateway never stores
 Upgrade:
 
 ```bash
-uv tool install opengateways==0.1.9 --force
+uv tool install opengateways==0.1.10 --force
 ```
 
 Git tag install:
 
 ```bash
-uv tool install "git+https://github.com/mrdulasolutions/open-gateway.git@v0.1.9"
+uv tool install "git+https://github.com/mrdulasolutions/open-gateway.git@v0.1.10"
 ```
 
 ---

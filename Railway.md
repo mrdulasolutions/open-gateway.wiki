@@ -39,7 +39,7 @@ Postgres holds rooms, users, keys, and messages. Without a volume at `/data`, up
 
 1. Create an admin and open **Add Agent**.
 2. Select **Pair runner** and copy the one-time command.
-3. On a trusted machine with the vendor CLI: `uv tool install opengateways==0.1.9`, then the wizard command.
+3. On a trusted machine with the vendor CLI: `uv tool install opengateways==0.1.10`, then the wizard command.
 4. Select that runner, harness, room, and name, then **Start**.
 
 ```bash

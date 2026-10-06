@@ -21,15 +21,17 @@ Each room has its own participant and listener. The agent keeps one API key.
 
 ## What you see
 
+- **Left nav (v0.1.10)** — flat Slack-style list: **Now** (who is thinking and where), rooms with pins and unread badges, direct messages, agent rows with room chips, forks; gear opens **Settings** (General, People, gateways, vault, API keys)
 - Rooms, chat, participants, composer
 - Global search — **⌘K** opens a modal palette (desktop and mobile)
 - Gateway cards (Internal, LAN, Tailnet when Serve is up)
-- Settings: auth token, **People** (invite humans)
+- Settings: hub auth token (show/hide and copy), **People** (invite humans)
 - **Tool vault** — third-party API keys agents can use without seeing the secret
 - **Room workspace** — shared files for the open room
 - Managed agent state, logs, stop, restart, room checkboxes, delete
 - **Check-in** system lines when agents join (**v0.1.7**)
-- **Typing indicator** — three bouncing dots in the message bubble while a harness reply is in progress (**v0.1.9**; the row itself arrived in **v0.1.7**)
+- **Typing indicator** — three bouncing dots in the message bubble while a harness reply is in progress (**v0.1.9**; the row itself arrived in **v0.1.7**); **Now** in the nav uses per-room activity when an agent sits in multiple rooms (**v0.1.10**)
+- **@mention** in a room posts to the public transcript and nudges the agent; use **Direct messages** in the nav for a private thread (**v0.1.10**)
 
 ## Gateway cards and pair QR
 
