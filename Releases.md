@@ -6,11 +6,13 @@
 | CLI | `opengateways` (alias `opengateway`) |
 | Import | `opengateway` |
 | GHCR | `ghcr.io/mrdulasolutions/open-gateway` |
-| Git tags | `v0.1.12`, … |
+| Git tags | `v0.1.13`, … |
 
 PyPI rejects the name `open-gateway`. The published project is **`opengateways`**.
 
 ## Current
+
+**v0.1.13** (2026-10-05) — A runner paired before the admin account exists shows up in Add Agent. The local runner keeps `http://127.0.0.1` when the hub advertises Tailscale.
 
 **v0.1.12** (2026-10-05) — Tailscale Serve, Funnel, and a LAN bind on this machine install the local background runner when the hub starts. Add Agent waits for it instead of showing a connect command.
 
@@ -40,7 +42,7 @@ Pushing `v*` runs **Publish OSS**:
 - GHCR image tagged with the version
 
 ```bash
-git tag v0.1.12
+git tag v0.1.13
 git push origin main --tags
 ```
 

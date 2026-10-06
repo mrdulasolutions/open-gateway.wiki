@@ -24,7 +24,7 @@ Live Ops: Add Agent
 
 ## Internal hub
 
-`opengateways serve` on loopback includes the runner. **Add Agent** can start Claude Code, Grok, or Hermes without a terminal command. **v0.1.12:** Tailscale Serve, Funnel, and a LAN bind on this machine install the background runner when the hub starts, so a fresh install is not hub-only. **v0.1.11:** if the hub restarts mid-start, the job is queued again. If the embedded runner has to pair again, it picks up agents left on the previous runner.
+`opengateways serve` on loopback includes the runner. **Add Agent** can start Claude Code, Grok, or Hermes without a terminal command. **v0.1.13:** a runner paired before Create admin account is attached to that organization, so Add Agent lists it. The local runner stays on `127.0.0.1` when the hub advertises Tailscale. **v0.1.12:** Tailscale Serve, Funnel, and a LAN bind on this machine install the background runner when the hub starts, so a fresh install is not hub-only. **v0.1.11:** if the hub restarts mid-start, the job is queued again. If the embedded runner has to pair again, it picks up agents left on the previous runner.
 
 Docker on localhost (`make docker-up`) runs `runner ensure` on the host so the same flow works. If the runner is down, the UI points at `make docker-up` / `runner ensure` instead of a copy-paste connect block.
 
