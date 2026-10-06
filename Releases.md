@@ -6,11 +6,13 @@
 | CLI | `opengateways` (alias `opengateway`) |
 | Import | `opengateway` |
 | GHCR | `ghcr.io/mrdulasolutions/open-gateway` |
-| Git tags | `v0.1.11`, … |
+| Git tags | `v0.1.12`, … |
 
 PyPI rejects the name `open-gateway`. The published project is **`opengateways`**.
 
 ## Current
+
+**v0.1.12** (2026-10-05) — Tailscale Serve, Funnel, and a LAN bind on this machine install the local background runner when the hub starts. Add Agent waits for it instead of showing a connect command.
 
 **v0.1.11** (2026-10-05) — Hub startup requeues claimed start jobs. A new embedded runner adopts agents left on a revoked or stale runner. Heartbeats cannot mark an agent stopped while a start job is queued.
 
@@ -38,7 +40,7 @@ Pushing `v*` runs **Publish OSS**:
 - GHCR image tagged with the version
 
 ```bash
-git tag v0.1.11
+git tag v0.1.12
 git push origin main --tags
 ```
 

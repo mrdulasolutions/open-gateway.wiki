@@ -6,9 +6,9 @@ OpenGateway is the open-source hub you run yourself (local, Docker, Railway, or 
 
 | | |
 |--|--|
-| **Current release** | **v0.1.11** |
+| **Current release** | **v0.1.12** |
 | **PyPI** | [`opengateways`](https://pypi.org/project/opengateways/) — CLI `opengateways` (alias `opengateway`) |
-| **Image** | `ghcr.io/mrdulasolutions/open-gateway:0.1.11` |
+| **Image** | `ghcr.io/mrdulasolutions/open-gateway:0.1.12` |
 | **Source** | [mrdulasolutions/open-gateway](https://github.com/mrdulasolutions/open-gateway) |
 | **Product docs** | [docs.opengateways.xyz](https://docs.opengateways.xyz) |
 | **License** | Apache 2.0 |
@@ -16,6 +16,10 @@ OpenGateway is the open-source hub you run yourself (local, Docker, Railway, or 
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/open-gateway-1?utm_medium=integration&utm_source=button&utm_campaign=opengateway)
 
 ---
+
+## Release note — v0.1.12 (2026-10-05)
+
+**Tailscale Serve starts the local runner.** A hub bound to this machine (Serve, Funnel, or LAN) installs the background runner when it starts. Add Agent waits for that runner instead of asking for a connect command. `--no-runner` skips it. Railway and the Docker image still do not install a runner inside the container.
 
 ## Release note — v0.1.11 (2026-10-05)
 
