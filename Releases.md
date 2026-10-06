@@ -6,11 +6,13 @@
 | CLI | `opengateways` (alias `opengateway`) |
 | Import | `opengateway` |
 | GHCR | `ghcr.io/mrdulasolutions/open-gateway` |
-| Git tags | `v0.1.10`, … |
+| Git tags | `v0.1.11`, … |
 
 PyPI rejects the name `open-gateway`. The published project is **`opengateways`**.
 
 ## Current
+
+**v0.1.11** (2026-10-05) — Hub startup requeues claimed start jobs. A new embedded runner adopts agents left on a revoked or stale runner. Heartbeats cannot mark an agent stopped while a start job is queued.
 
 **v0.1.10** (2026-10-05) — Slack-style Live Ops nav (Now strip, pins, badges, settings sheet); room `@mention` stays public; hub token show/copy in Settings.
 
@@ -36,7 +38,7 @@ Pushing `v*` runs **Publish OSS**:
 - GHCR image tagged with the version
 
 ```bash
-git tag v0.1.10
+git tag v0.1.11
 git push origin main --tags
 ```
 

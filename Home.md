@@ -6,9 +6,9 @@ OpenGateway is the open-source hub you run yourself (local, Docker, Railway, or 
 
 | | |
 |--|--|
-| **Current release** | **v0.1.10** |
+| **Current release** | **v0.1.11** |
 | **PyPI** | [`opengateways`](https://pypi.org/project/opengateways/) — CLI `opengateways` (alias `opengateway`) |
-| **Image** | `ghcr.io/mrdulasolutions/open-gateway:0.1.10` |
+| **Image** | `ghcr.io/mrdulasolutions/open-gateway:0.1.11` |
 | **Source** | [mrdulasolutions/open-gateway](https://github.com/mrdulasolutions/open-gateway) |
 | **Product docs** | [docs.opengateways.xyz](https://docs.opengateways.xyz) |
 | **License** | Apache 2.0 |
@@ -16,6 +16,10 @@ OpenGateway is the open-source hub you run yourself (local, Docker, Railway, or 
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/open-gateway-1?utm_medium=integration&utm_source=button&utm_campaign=opengateway)
 
 ---
+
+## Release note — v0.1.11 (2026-10-05)
+
+**Runner recovery.** If the hub restarts while Add Agent is starting, the start job is queued again. A new embedded runner takes over agents whose previous runner was revoked or rejected, instead of leaving them stuck on "starting."
 
 ## Release note — v0.1.10 (2026-10-05)
 
